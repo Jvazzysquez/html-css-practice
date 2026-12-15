@@ -1,0 +1,39 @@
+:root{
+    --text:#FFD131;
+    --background:#F5B82E;
+
+}
+
+
+body{
+    font-family: cursive;
+    background-color:var(--background);
+    color: var(--text);
+    margin: 20px;
+    text-align: center;
+}
+h1{
+    background-color: #F4AC32;
+}
+p, ul, ol, table{
+    max-width: 600px;
+    margin: 0 auto 1em auto;
+    text-align: left;
+}
+table{
+    background-color: black;
+    color:#FFD289;
+    width: 60%;
+}
+th, td{
+    border: 1px, solid, white
+}
+a{
+    color:blue;
+}
+a:hover{
+    color:yellow;
+}
+img{
+    width: 400px;
+}
