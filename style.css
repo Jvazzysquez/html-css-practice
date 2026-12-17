@@ -8,9 +8,11 @@
 body{
     font-family: cursive;
     background-color:var(--background);
+    background-image: url('coolbeans.gif');
     color: var(--text);
     margin: 20px;
     text-align: center;
+    cursor: url(https://img.icons8.com/?size=100&id=fZBdJ5XOB8Az&format=png&color=000000) 16 16, auto;
 }
 h1{
     background-color: #F4AC32;
@@ -36,4 +38,7 @@ a:hover{
 }
 img{
     width: 400px;
+    border: 2px solid var(--almond);
+    border-radius: 8px;
+    box-shadow: 0 6px 6px 0 rgba(193, 52, 52, 0.5);
 }
